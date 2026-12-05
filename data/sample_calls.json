@@ -1,0 +1,33 @@
+
+[
+  {
+    "call_id": "CALL001",
+    "agent_id": "AGENT001",
+    "transcript": "Hello, how can I help you today?"
+  },
+  {
+    "call_id": "CALL002",
+    "agent_id": "AGENT001",
+    "transcript": "We offer guaranteed returns to all customers."
+  },
+  {
+    "call_id": "CALL003",
+    "agent_id": "AGENT002",
+    "transcript": "We completed this transaction without your consent."
+  },
+  {
+    "call_id": "CALL004",
+    "agent_id": "AGENT002",
+    "transcript": "I want to speak to a human representative."
+  },
+  {
+    "call_id": "CALL005",
+    "agent_id": "AGENT003",
+    "transcript": "Your phone number is 9876543210."
+  },
+  {
+    "call_id": "CALL006",
+    "agent_id": "AGENT003",
+    "transcript": "Guaranteed returns are a scam. Never trust such promises."
+  }
+]
